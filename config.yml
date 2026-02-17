@@ -1,0 +1,10 @@
+# 挖掘多少次复制一个
+dupe-times: 50
+# 启用/禁用复制
+global-enable: true
+# 启用/禁用复制成功提示消息
+global-msg: true
+# 启用/禁用冷却
+enable-tip: true
+# 冷却时间(分钟 也可以设置为 -1 禁用)
+cooldown: -1

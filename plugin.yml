@@ -1,0 +1,29 @@
+name: ShulkerDupePro
+version: 2.20
+main: org.chat.shulkerDupe.ShulkerDupeProPlugin
+api-version: "1.21"
+description: 高级潜影盒复制插件
+author: 2a2t.org
+
+commands:
+  sd:
+    description: 潜影盒复制插件主命令
+    usage: |
+      /sd info - 查看复制信息
+      /sd on/off - 开启/关闭复制功能
+      /sd msg - 切换提示消息
+      /sd add - 添加黑名单物品(管理员)
+      /sd remove - 移除黑名单物品(管理员)
+      /sd list - 列出黑名单物品(管理员)
+      /sd reload - 重载配置(管理员)
+      /sd clear [玩家] - 清除数据(管理员)
+      /sd dupe on/off - 全局开关复制(管理员)
+      /sd msg on/off - 全局开关消息(管理员)
+
+permissions:
+  shulkerdupe.use:
+    description: 允许使用潜影盒复制功能
+    default: op
+  shulkerdupe.admin:
+    description: 管理潜影盒复制插件
+    default: op

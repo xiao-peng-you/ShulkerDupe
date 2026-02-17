@@ -1,0 +1,8 @@
+Notch:
+  DupeCount: 12
+  Enable: true
+  Msg: true
+Steve:
+  DupeCount: 5
+  Enable: false
+  Msg: true
